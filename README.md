@@ -1,7 +1,8 @@
 # Eigenformer Revisited
 
 Code and recorded results for **Graph Transformers without Explicit Positional Encodings: Eigenformer Revisited**
-(version 4 of [arXiv:2401.17791](https://arxiv.org/abs/2401.17791)).
+(version 4 of [arXiv:2401.17791](https://arxiv.org/abs/2401.17791)). Until version 4 is posted, that page shows
+an earlier version, which describes a different model and evaluation.
 
 Eigenformer is a graph Transformer whose attention weights are learned functions of the graph Laplacian's
 spectrum. It adds no precomputed positional or structural vectors to the node features. This repository holds
