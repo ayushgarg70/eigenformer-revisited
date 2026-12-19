@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eigenformer"
+version = "4.0.0"
+description = "Eigenformer: graph Transformers with learned spectral attention"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Ayush Garg" }]
+requires-python = ">=3.11"
+dependencies = ["torch>=2.6", "numpy>=1.26"]
+
+[project.urls]
+Repository = "https://github.com/ayushgarg70/eigenformer-revisited"
+Paper = "https://arxiv.org/abs/2401.17791"
+
+[project.optional-dependencies]
+analysis = ["scipy>=1.14", "matplotlib>=3.8"]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["eigenformer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

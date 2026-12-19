@@ -1,0 +1,371 @@
+{
+ "note": "Circulant skip links: ten classes C(41, {1, R}) with R in the list below, 15 relabellings each, constant node inputs. Five stratified folds; for fold q the model is trained on three folds, validated on fold q+1 mod 5 and scored once on held-out fold q, with seeds 0 and 1. The ten runs of a variant are dependent (overlapping folds, relabelled templates), so the spread is descriptive. Accuracies are fractions; chance is 0.1. These are diagnostic folds, not the published splits of the dataset.",
+ "skip_lengths": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  9,
+  11,
+  12,
+  13,
+  16
+ ],
+ "model": {
+  "layers": 2,
+  "width": 32,
+  "heads": 4,
+  "filter_hidden": 16,
+  "pooling": "mean",
+  "epochs": 100,
+  "batch_size": 10,
+  "learning_rate": 0.001
+ },
+ "variants": [
+  {
+   "filter_input": "chebyshev",
+   "edge_values": true,
+   "normalization": "pre-LayerNorm",
+   "parameters": 18138,
+   "validation_accuracy": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "held_out_accuracy": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "runs": [
+    {
+     "fold": 0,
+     "seed": 0,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 0,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 1,
+     "seed": 0,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 1,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 2,
+     "seed": 0,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 2,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 3,
+     "seed": 0,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 3,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 4,
+     "seed": 0,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    },
+    {
+     "fold": 4,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 1.0,
+     "held_out_accuracy": 1.0
+    }
+   ]
+  },
+  {
+   "filter_input": "raw",
+   "edge_values": true,
+   "normalization": "pre-LayerNorm",
+   "parameters": 17882,
+   "validation_accuracy": {
+    "mean": 0.15000000223517418,
+    "sd": 0.05270462845483314
+   },
+   "held_out_accuracy": {
+    "mean": 0.15000000223517418,
+    "sd": 0.05270462845483314
+   },
+   "runs": [
+    {
+     "fold": 0,
+     "seed": 0,
+     "selected_epoch": 97,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 0,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 1,
+     "seed": 0,
+     "selected_epoch": 97,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 1,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 2,
+     "seed": 0,
+     "selected_epoch": 97,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 2,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 3,
+     "seed": 0,
+     "selected_epoch": 97,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 3,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 4,
+     "seed": 0,
+     "selected_epoch": 97,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 4,
+     "seed": 1,
+     "selected_epoch": 100,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    }
+   ]
+  },
+  {
+   "filter_input": "chebyshev",
+   "edge_values": false,
+   "normalization": "pre-LayerNorm",
+   "parameters": 16090,
+   "validation_accuracy": {
+    "mean": 0.10000000149011612,
+    "sd": 0.0
+   },
+   "held_out_accuracy": {
+    "mean": 0.10000000149011612,
+    "sd": 0.0
+   },
+   "runs": [
+    {
+     "fold": 0,
+     "seed": 0,
+     "selected_epoch": 42,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 0,
+     "seed": 1,
+     "selected_epoch": 85,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 1,
+     "seed": 0,
+     "selected_epoch": 42,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 1,
+     "seed": 1,
+     "selected_epoch": 85,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 2,
+     "seed": 0,
+     "selected_epoch": 42,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 2,
+     "seed": 1,
+     "selected_epoch": 85,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 3,
+     "seed": 0,
+     "selected_epoch": 42,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 3,
+     "seed": 1,
+     "selected_epoch": 85,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 4,
+     "seed": 0,
+     "selected_epoch": 42,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 4,
+     "seed": 1,
+     "selected_epoch": 85,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    }
+   ]
+  },
+  {
+   "filter_input": "chebyshev",
+   "edge_values": true,
+   "normalization": "post-residual BatchNorm",
+   "parameters": 18074,
+   "validation_accuracy": {
+    "mean": 0.1600000023841858,
+    "sd": 0.05163977871892488
+   },
+   "held_out_accuracy": {
+    "mean": 0.1600000023841858,
+    "sd": 0.05163977871892488
+   },
+   "runs": [
+    {
+     "fold": 0,
+     "seed": 0,
+     "selected_epoch": 55,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 0,
+     "seed": 1,
+     "selected_epoch": 1,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 1,
+     "seed": 0,
+     "selected_epoch": 1,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 1,
+     "seed": 1,
+     "selected_epoch": 86,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 2,
+     "seed": 0,
+     "selected_epoch": 70,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 2,
+     "seed": 1,
+     "selected_epoch": 13,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 3,
+     "seed": 0,
+     "selected_epoch": 1,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 3,
+     "seed": 1,
+     "selected_epoch": 97,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    },
+    {
+     "fold": 4,
+     "seed": 0,
+     "selected_epoch": 1,
+     "validation_accuracy": 0.10000000149011612,
+     "held_out_accuracy": 0.10000000149011612
+    },
+    {
+     "fold": 4,
+     "seed": 1,
+     "selected_epoch": 19,
+     "validation_accuracy": 0.20000000298023224,
+     "held_out_accuracy": 0.20000000298023224
+    }
+   ]
+  }
+ ]
+}

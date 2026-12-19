@@ -1,0 +1,221 @@
+{
+ "note": "Each comparison is variant minus baseline on the validation selection score, tested with a two-sided Welch t-test. Comparisons sharing a group were corrected together with the stated rule.",
+ "comparisons": [
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-cheb-ln-127k",
+   "baseline": "zinc/static-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/static-cheb-ln-127k",
+   "baseline": "zinc/static-raw-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/static-affine-ln-127k",
+   "baseline": "zinc/static-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-affine-ln-127k",
+   "baseline": "zinc/fm-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-no-pairvalues-cheb-ln-127k",
+   "baseline": "zinc/fm-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-no-querykey-cheb-ln-127k",
+   "baseline": "zinc/fm-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-no-degreescaling-cheb-ln-127k",
+   "baseline": "zinc/fm-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-no-degrees-cheb-ln-127k",
+   "baseline": "zinc/fm-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-127k-ln",
+   "variant": "zinc/fm-legacyactivation-cheb-ln-127k",
+   "baseline": "zinc/fm-cheb-ln-127k",
+   "correction": "bonferroni"
+  },
+  {
+   "group": "zinc-500k-ln",
+   "variant": "zinc/static-cheb-ln-500k",
+   "baseline": "zinc/static-raw-ln-500k",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-500k-ln",
+   "variant": "zinc/fm-cheb-ln-500k",
+   "baseline": "zinc/static-cheb-ln-500k",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-500k-screen",
+   "variant": "zinc/static-dropout-cheb-ln-500k-e500",
+   "baseline": "zinc/static-cheb-ln-500k-e500",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-500k-screen",
+   "variant": "zinc/static-weightdecay-cheb-ln-500k-e500",
+   "baseline": "zinc/static-cheb-ln-500k-e500",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-500k-screen",
+   "variant": "zinc/static-cheb-bn-500k-e500",
+   "baseline": "zinc/static-cheb-ln-500k-e500",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-500k-screen",
+   "variant": "zinc/static-earlierallocation-cheb-ln-500k-e500",
+   "baseline": "zinc/static-cheb-ln-500k-e500",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-500k-normalization",
+   "variant": "zinc/static-cheb-bn-500k",
+   "baseline": "zinc/static-cheb-ln-500k",
+   "correction": "none"
+  },
+  {
+   "group": "zinc-500k-bn-filter-input",
+   "variant": "zinc/static-cheb-bn-500k",
+   "baseline": "zinc/static-raw-bn-500k",
+   "correction": "none"
+  },
+  {
+   "group": "zinc-127k-bn-filter-input",
+   "variant": "zinc/static-cheb-bn-127k",
+   "baseline": "zinc/static-raw-bn-127k",
+   "correction": "none"
+  },
+  {
+   "group": "filter-input-sbm",
+   "variant": "pattern/static-cheb-bn",
+   "baseline": "pattern/static-raw-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "filter-input-sbm",
+   "variant": "cluster/static-cheb-bn",
+   "baseline": "cluster/static-raw-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "filter-input-superpixels",
+   "variant": "mnist/static-cheb-bn",
+   "baseline": "mnist/static-raw-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "filter-input-superpixels",
+   "variant": "cifar10/static-cheb-bn",
+   "baseline": "cifar10/static-raw-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "filter-input-peptides",
+   "variant": "peptides-func/static-cheb-bn",
+   "baseline": "peptides-func/static-raw-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "filter-input-peptides",
+   "variant": "peptides-struct/static-cheb-bn",
+   "baseline": "peptides-struct/static-raw-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-cluster",
+   "variant": "cluster/fm-cheb-bn",
+   "baseline": "cluster/static-cheb-bn",
+   "correction": "none"
+  },
+  {
+   "group": "fm-cluster-removals",
+   "variant": "cluster/fm-cheb-bn",
+   "baseline": "cluster/fm-no-querykey-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-cluster-removals",
+   "variant": "cluster/fm-cheb-bn",
+   "baseline": "cluster/fm-no-degrees-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-cluster-removals",
+   "variant": "cluster/fm-cheb-bn",
+   "baseline": "cluster/fm-no-pairvalues-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-pattern-mnist",
+   "variant": "pattern/fm-cheb-bn",
+   "baseline": "pattern/static-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-pattern-mnist",
+   "variant": "mnist/fm-cheb-bn",
+   "baseline": "mnist/static-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-peptides",
+   "variant": "peptides-func/fm-cheb-bn",
+   "baseline": "peptides-func/static-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-peptides",
+   "variant": "peptides-struct/fm-cheb-bn",
+   "baseline": "peptides-struct/static-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-zinc-cifar10",
+   "variant": "zinc/fm-cheb-bn-500k",
+   "baseline": "zinc/static-cheb-bn-500k",
+   "correction": "holm"
+  },
+  {
+   "group": "fm-zinc-cifar10",
+   "variant": "cifar10/fm-cheb-bn",
+   "baseline": "cifar10/static-cheb-bn",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-pair-state",
+   "variant": "zinc/fm-pairstate-cheb-bn-500k",
+   "baseline": "zinc/fm-cheb-bn-500k",
+   "correction": "holm"
+  },
+  {
+   "group": "zinc-pair-state",
+   "variant": "zinc/fm-edgeupdates-cheb-bn-500k",
+   "baseline": "zinc/fm-cheb-bn-500k",
+   "correction": "holm"
+  }
+ ]
+}

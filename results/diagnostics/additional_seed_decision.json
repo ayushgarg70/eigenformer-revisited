@@ -1,0 +1,30 @@
+{
+ "note": "Rule fixed while the first two seeds of each variant were training: add two seeds to a variant whose two-seed mean validation MAE is below the best previous mean validation MAE, or whose two-seed mean test MAE is below the best previous mean test MAE. Test scores therefore entered this decision about sample size. Neither variant qualified and no further run was made.",
+ "thresholds": {
+  "validation_mae": {
+   "value": 0.08944278287887573,
+   "from": "zinc/static-cheb-bn-500k"
+  },
+  "test_mae": {
+   "value": 0.06459908354282379,
+   "from": "zinc/fm-cheb-bn-500k"
+  }
+ },
+ "variants": {
+  "zinc/fm-pairstate-cheb-bn-500k": {
+   "validation_mae_mean": 0.08972572422027589,
+   "test_mae_mean": 0.06502171182632446,
+   "below_validation_threshold": false,
+   "below_test_threshold": false,
+   "seeds_added": false
+  },
+  "zinc/fm-edgeupdates-cheb-bn-500k": {
+   "validation_mae_mean": 0.08998051929473877,
+   "test_mae_mean": 0.06812717533111573,
+   "below_validation_threshold": false,
+   "below_test_threshold": false,
+   "seeds_added": false
+  }
+ },
+ "decided_utc": "2026-12-18T23:43:05Z"
+}
